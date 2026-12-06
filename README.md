@@ -22,7 +22,7 @@ Get-FileHash .\RDPWrap.zip -Algorithm SHA256
 It must equal:
 
 ```
-B00368460D78206F0C2A8B742A7C3A993A6E0E755234FE4A8B985DCAB3012D7B
+AC91258F7F8B26E74035531084C77D11E739DBA89284E665909ABF6DB595F917
 ```
 
 > Your antivirus may say **"HackTool: RDPWrap"**. That is normal — RDP Wrapper changes how Windows RDP works, it is **not** a virus. The app also checks its own files on start and warns you if anything was changed since release.
