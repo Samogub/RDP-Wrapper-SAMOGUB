@@ -61,9 +61,4 @@ Yes. It only **unlocks** the Remote Desktop that Windows already has (multiple s
 
 ---
 
-## 🙏 Credits
-
-- **RDP Wrapper** by Stas'M Corp. (stascorp)
-- **rdpwrap.ini** config by sebaxakerhtc
-- **Remote Desktop Plus** (rdp.exe) by donkz
-- App, setup and this pack by **⎝⎝✧SAMOGUB✧⎠⎠**
+<sub>Credits: RDP Wrapper by stascorp, config by sebaxakerhtc, Remote Desktop Plus by donkz. App by ⎝⎝✧SAMOGUB✧⎠⎠</sub>
