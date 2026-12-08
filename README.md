@@ -38,6 +38,8 @@ AC91258F7F8B26E74035531084C77D11E739DBA89284E665909ABF6DB595F917
 5. **3 Bot Windows** → **Prepare**, then sign the bot user out and in. One button makes Windows exactly the way the bot wants (scale 100 %, English keyboard, no pop-ups, no HDR, clean colours). **OCR check** installs English text recognition if missing.
 6. Start the bot. **Minimise** the RDP window — closing it with ✕ stops Roblox drawing and the bot goes blind.
 
+**Which file for my Windows?** One zip for every Windows 10 and 11 — no ini to pick. RDP stopped after a Windows update (red **Too new** tile on **Start here**)? Press **1 Install → Repair**.
+
 Full guide: **`README.txt`** inside the pack.
 
 ---
@@ -50,7 +52,8 @@ Full guide: **`README.txt`** inside the pack.
 - **Bot user** in one step, password never expires.
 - **Keep bot session alive** and **PC never sleeps** — on from the first start.
 - **Start AD Bot on login.**
-- **Repair after a Windows update** — newest config, never an older one. Puts back `rdpwrap.dll` if the antivirus deleted it.
+- **Repair after a Windows update** — updates the config by itself: takes the newest `rdpwrap.ini` of this pack, your installed one and the internet (sebaxakerhtc), never an older one. Puts back `rdpwrap.dll` if the antivirus deleted it.
+- **Config built on your PC** — Windows newer than every config? Repair builds the config on your PC (SAMOGUB offset finder: no internet, only reads `termsrv.dll`, 64-bit Windows). Not sure? It writes nothing and tells you to wait for the official config.
 - **File check** — the app warns you if a pack file was changed since release.
 
 ---
